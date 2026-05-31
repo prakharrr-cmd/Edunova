@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Dashboard | EduNova</title>
+
+<link rel="stylesheet" href="css/dashboard.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+<div class="logo">
+<i class="fa-solid fa-graduation-cap"></i>
+EduNova
+</div>
+
+<ul>
+
+<li class="active">
+<i class="fa-solid fa-house"></i>
+Dashboard
+</li>
+
+<li onclick="location.href='courses.html'">
+<i class="fa-solid fa-book"></i>
+Courses
+</li>
+
+<li onclick="location.href='profile.html'">
+<i class="fa-solid fa-user"></i>
+Profile
+</li>
+
+<li onclick="location.href='settings.html'">
+<i class="fa-solid fa-gear"></i>
+Settings
+</li>
+
+<li id="logoutBtn">
+<i class="fa-solid fa-right-from-bracket"></i>
+Logout
+</li>
+
+</ul>
+
+</aside>
+
+<!-- MAIN -->
+
+<main class="main-content">
+
+<header class="topbar">
+
+<div>
+<h2>Welcome Back 👋</h2>
+<p id="username"></p>
+</div>
+
+<div class="top-actions">
+
+<button id="themeToggle">
+<i class="fa-solid fa-moon"></i>
+</button>
+
+<img
+class="avatar"
+src="https://i.pravatar.cc/100"
+alt=""
+>
+
+</div>
+
+</header>
+
+<!-- STATS -->
+
+<section class="stats-grid">
+
+<div class="stat-card">
+<h3>Courses Enrolled</h3>
+<h1>12</h1>
+</div>
+
+<div class="stat-card">
+<h3>Hours Studied</h3>
+<h1>156</h1>
+</div>
+
+<div class="stat-card">
+<h3>Assignments Due</h3>
+<h1>4</h1>
+</div>
+
+<div class="stat-card">
+<h3>Certificates</h3>
+<h1>7</h1>
+</div>
+
+</section>
+
+<!-- CHARTS -->
+
+<section class="charts">
+
+<div class="chart-card">
+
+<h3>Learning Progress</h3>
+
+<canvas id="progressChart"></canvas>
+
+</div>
+
+<div class="chart-card">
+
+<h3>Attendance</h3>
+
+<canvas id="attendanceChart"></canvas>
+
+</div>
+
+</section>
+
+<!-- ACTIVITY -->
+
+<section class="dashboard-grid">
+
+<div class="activity-card">
+
+<h3>Recent Activity</h3>
+
+<div class="timeline">
+
+<div class="timeline-item">
+Completed React Module
+</div>
+
+<div class="timeline-item">
+Submitted Assignment
+</div>
+
+<div class="timeline-item">
+Joined AI Workshop
+</div>
+
+<div class="timeline-item">
+Earned Certificate
+</div>
+
+</div>
+
+</div>
+
+<div class="classes-card">
+
+<h3>Upcoming Classes</h3>
+
+<div class="class-item">
+
+<h4>Machine Learning</h4>
+
+<p>Tomorrow - 10:00 AM</p>
+
+</div>
+
+<div class="class-item">
+
+<h4>Web Development</h4>
+
+<p>Today - 6:00 PM</p>
+
+</div>
+
+<div class="class-item">
+
+<h4>Java DSA</h4>
+
+<p>Friday - 8:00 PM</p>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+</div>
+
+<script src="js/dashboard.js"></script>
+
+</body>
+</html>

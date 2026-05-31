@@ -1,0 +1,187 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Inter,sans-serif;
+}
+
+body{
+background:#f8fafc;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:white;
+box-shadow:0 4px 15px rgba(0,0,0,.08);
+}
+
+.logo{
+font-size:24px;
+font-weight:700;
+color:#4F46E5;
+}
+
+.search-box input{
+padding:12px;
+width:300px;
+border:1px solid #ddd;
+border-radius:12px;
+}
+
+.filters{
+padding:30px 8%;
+display:flex;
+gap:20px;
+}
+
+.filters select{
+padding:12px;
+border-radius:12px;
+border:1px solid #ddd;
+}
+
+.course-grid{
+padding:0 8% 50px;
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.course-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s;
+cursor:pointer;
+}
+
+.course-card:hover{
+transform:translateY(-10px);
+}
+
+.course-card img{
+width:100%;
+height:220px;
+object-fit:cover;
+}
+
+.course-content{
+padding:20px;
+}
+
+.course-content h3{
+margin-bottom:10px;
+}
+
+.price{
+font-size:22px;
+font-weight:700;
+color:#4F46E5;
+}
+
+.pagination{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:30px;
+}
+
+.pagination button{
+padding:10px 20px;
+border:none;
+background:#4F46E5;
+color:white;
+border-radius:10px;
+cursor:pointer;
+}
+
+.course-hero{
+padding:80px 8%;
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:50px;
+align-items:center;
+}
+
+.detail-image{
+width:100%;
+border-radius:25px;
+}
+
+#enrollBtn{
+padding:14px 25px;
+background:#4F46E5;
+border:none;
+color:white;
+border-radius:12px;
+cursor:pointer;
+margin-top:20px;
+}
+
+.curriculum,
+.instructor,
+.reviews-section{
+padding:50px 8%;
+}
+
+.module{
+margin-bottom:15px;
+}
+
+.module-btn{
+width:100%;
+padding:20px;
+border:none;
+background:white;
+cursor:pointer;
+text-align:left;
+font-size:18px;
+}
+
+.module-content{
+display:none;
+padding:20px;
+background:#eef2ff;
+}
+
+.instructor-card{
+display:flex;
+align-items:center;
+gap:20px;
+background:white;
+padding:20px;
+border-radius:20px;
+}
+
+.instructor-card img{
+width:100px;
+height:100px;
+border-radius:50%;
+}
+
+.review{
+background:white;
+padding:20px;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+@media(max-width:900px){
+
+.course-grid{
+grid-template-columns:1fr;
+}
+
+.course-hero{
+grid-template-columns:1fr;
+}
+
+.search-box input{
+width:100%;
+}
+
+}

@@ -1,0 +1,61 @@
+body{
+font-family:Inter,sans-serif;
+background:#f8fafc;
+padding:30px;
+}
+
+.topbar{
+display:flex;
+justify-content:space-between;
+margin-bottom:30px;
+}
+
+.room-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.room-card{
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 8px 20px rgba(0,0,0,.08);
+}
+
+.room-card button{
+padding:12px 20px;
+border:none;
+background:#4F46E5;
+color:white;
+border-radius:10px;
+cursor:pointer;
+margin-top:10px;
+}
+
+.discussion{
+margin-top:50px;
+}
+
+#chatBox{
+height:300px;
+overflow-y:auto;
+background:white;
+padding:20px;
+border-radius:15px;
+margin-bottom:15px;
+}
+
+.chat-input{
+display:flex;
+gap:10px;
+}
+
+.chat-input input{
+flex:1;
+padding:12px;
+}
+
+.chat-input button{
+padding:12px 20px;
+}

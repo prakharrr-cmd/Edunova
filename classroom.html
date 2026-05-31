@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Live Classroom</title>
+
+<link rel="stylesheet" href="css/classroom.css">
+
+<link
+rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+/>
+
+</head>
+
+<body>
+
+<header class="topbar">
+
+<h2>Live Classrooms</h2>
+
+<div class="online-badge">
+🟢 Live
+</div>
+
+</header>
+
+<section class="room-grid">
+
+<div class="room-card">
+
+<h3>Web Development Bootcamp</h3>
+
+<p>Participants: 128</p>
+
+<button onclick="joinRoom('Web Development')">
+Join Room
+</button>
+
+</div>
+
+<div class="room-card">
+
+<h3>Machine Learning Live</h3>
+
+<p>Participants: 87</p>
+
+<button onclick="joinRoom('Machine Learning')">
+Join Room
+</button>
+
+</div>
+
+<div class="room-card">
+
+<h3>UI UX Design Workshop</h3>
+
+<p>Participants: 65</p>
+
+<button onclick="joinRoom('UI UX Design')">
+Join Room
+</button>
+
+</div>
+
+</section>
+
+<section class="discussion">
+
+<h2>Discussion Board</h2>
+
+<div id="chatBox"></div>
+
+<div class="chat-input">
+
+<input
+type="text"
+id="messageInput"
+placeholder="Ask a question..."
+>
+
+<button id="sendBtn">
+Send
+</button>
+
+</div>
+
+</section>
+
+<script src="js/classroom.js"></script>
+
+</body>
+</html>
